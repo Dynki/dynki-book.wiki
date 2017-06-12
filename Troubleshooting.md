@@ -2,7 +2,7 @@
 
 When trying to run the command:-
 
- git config --global user.email "deanselvey@gmail.com"
+ git config --global user.email "user@email.com"
 
 The following error occurs:-
 
